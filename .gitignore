@@ -1,0 +1,10 @@
+openclaw/
+persona-bot/
+**/node_modules/
+**/dist/
+**/.env
+**/.DS_Store
+**/.agents/
+**/.codex/
+**/.idea/
+**/*:Zone.Identifier
